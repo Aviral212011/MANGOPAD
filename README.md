@@ -50,7 +50,13 @@ Designed using **KiCad**.
   <img width="727" height="850" alt="3d view of pcb " src="https://github.com/user-attachments/assets/ec9b86ca-f36e-4c18-8601-d91fceaeacc6" />
 * pcb
   <img width="918" height="610" alt="schematic" src="https://github.com/user-attachments/assets/6158aa96-31be-41ce-8929-b803795d285b" />
-* schematics 
+* schematics
+
+---
+
+# Onshape link 
+ -https://cad.onshape.com/documents/2434c3e0c231e0292f60f60f/w/3172e3c15cdcdd465454e7c8/e/b875511515f05c0b635581f7?renderMode=0&uiState=6a19953d967ad61ab2483431
+---
 ## Author
 
 * Aviral Sen 
